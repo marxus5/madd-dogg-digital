@@ -66,5 +66,5 @@ document.getElementById('qf').addEventListener('submit', (event) => {
 	const subject = encodeURIComponent(`Quote request: ${interest}`);
 	const message = encodeURIComponent(body);
 
-	window.location.href = `mailto:ms@madd-dogg.co?subject=${subject}&body=${message}`;
+	window.location.href = `mailto:info@madd-dogg.co?subject=${subject}&body=${message}`;
 });
